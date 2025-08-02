@@ -1,0 +1,29 @@
+{
+  "name": "quickdesk",
+  "version": "1.0.0",
+  "description": "Simple Help Desk System",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node server.js",
+    "client": "cd client && npm start"
+  },
+  "keywords": [
+    "helpdesk",
+    "support",
+    "tickets"
+  ],
+  "author": "You",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
